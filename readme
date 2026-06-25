@@ -1,0 +1,106 @@
+# 📇 Agenda de Contatos em Python
+
+Este é um projeto simples de **agenda de contatos no terminal**, desenvolvido em Python.
+Ele permite gerenciar contatos de forma prática, incluindo funcionalidades como edição, favoritos e remoção.
+
+---
+
+## 🚀 Funcionalidades
+
+* 📞 Visualizar contatos cadastrados
+* ➕ Adicionar novos contatos
+* ✏️ Editar nome ou telefone
+* ⭐ Marcar contatos como favoritos
+* ❌ Remover contatos dos favoritos
+* 📌 Visualizar lista de favoritos
+* 🗑️ Deletar contatos
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+* Python 3
+
+---
+
+## ▶️ Como executar o projeto
+
+1. Clone o repositório:
+
+```bash
+git clone https://github.com/seu-usuario/nome-do-repositorio.git
+```
+
+2. Acesse a pasta:
+
+```bash
+cd nome-do-repositorio
+```
+
+3. Execute o arquivo:
+
+```bash
+python nome_do_arquivo.py
+```
+
+---
+
+## 💡 Como usar
+
+Ao rodar o programa, um menu será exibido com opções numeradas:
+
+```bash
+1. Visualizar contatos
+2. Adicionar contato
+3. Editar contato
+4. Marcar contato como favorito
+5. Desmarcar contato como favorito
+6. Visualizar contatos favoritos
+7. Deletar contato
+```
+
+Basta digitar o número da opção desejada e seguir as instruções no terminal.
+
+---
+
+## 📌 Estrutura dos dados
+
+Os contatos são armazenados em listas dentro do próprio código:
+
+* `contatos`: lista principal de contatos
+* `contatos_favoritos`: lista de contatos marcados como favoritos
+
+Cada contato possui:
+
+```python
+{
+  "nome": "Nome do contato",
+  "telefone": "Número do contato"
+}
+```
+
+---
+
+## ⚠️ Limitações
+
+* Os dados não são salvos permanentemente (são perdidos ao encerrar o programa)
+* Interface apenas em terminal (CLI)
+
+---
+
+## 🔮 Possíveis melhorias
+
+* 💾 Salvar contatos em arquivo (JSON ou banco de dados)
+* 🖥️ Criar interface gráfica (Tkinter ou PyQt)
+* 🌐 Transformar em API com Flask
+* 🔍 Adicionar busca de contatos
+* 📱 Criar versão web
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido por **Ryan** 🚀
+Em evolução constante na área de programação.
+
+---
