@@ -1,29 +1,29 @@
-# 📇 Agenda de Contatos em Python
+# Agenda de Contatos em Python
 
 Este é um projeto simples de **agenda de contatos no terminal**, desenvolvido em Python.
 Ele permite gerenciar contatos de forma prática, incluindo funcionalidades como edição, favoritos e remoção.
 
 ---
 
-## 🚀 Funcionalidades
+##  Funcionalidades
 
-* 📞 Visualizar contatos cadastrados
-* ➕ Adicionar novos contatos
-* ✏️ Editar nome ou telefone
-* ⭐ Marcar contatos como favoritos
-* ❌ Remover contatos dos favoritos
-* 📌 Visualizar lista de favoritos
-* 🗑️ Deletar contatos
+*  Visualizar contatos cadastrados
+*  Adicionar novos contatos
+*  Editar nome ou telefone
+*  Marcar contatos como favoritos
+*  Remover contatos dos favoritos
+*  Visualizar lista de favoritos
+*  Deletar contatos
 
 ---
 
-## 🛠️ Tecnologias utilizadas
+##  Tecnologias utilizadas
 
 * Python 3
 
 ---
 
-## ▶️ Como executar o projeto
+##  Como executar o projeto
 
 1. Clone o repositório:
 
@@ -45,7 +45,7 @@ python nome_do_arquivo.py
 
 ---
 
-## 💡 Como usar
+##  Como usar
 
 Ao rodar o programa, um menu será exibido com opções numeradas:
 
@@ -63,7 +63,7 @@ Basta digitar o número da opção desejada e seguir as instruções no terminal
 
 ---
 
-## 📌 Estrutura dos dados
+##  Estrutura dos dados
 
 Os contatos são armazenados em listas dentro do próprio código:
 
@@ -81,26 +81,26 @@ Cada contato possui:
 
 ---
 
-## ⚠️ Limitações
+##  Limitações
 
 * Os dados não são salvos permanentemente (são perdidos ao encerrar o programa)
 * Interface apenas em terminal (CLI)
 
 ---
 
-## 🔮 Possíveis melhorias
+##  Possíveis melhorias
 
-* 💾 Salvar contatos em arquivo (JSON ou banco de dados)
-* 🖥️ Criar interface gráfica (Tkinter ou PyQt)
-* 🌐 Transformar em API com Flask
-* 🔍 Adicionar busca de contatos
-* 📱 Criar versão web
+*  Salvar contatos em arquivo (JSON ou banco de dados)
+*  Criar interface gráfica (Tkinter ou PyQt)
+*  Transformar em API com Flask
+*  Adicionar busca de contatos
+*  Criar versão web
 
 ---
 
-## 👨‍💻 Autor
+##  Autor
 
-Desenvolvido por **Ryan** 🚀
+Desenvolvido por **Ryan Lucas Lima da Silva** 
 Em evolução constante na área de programação.
 
 ---
