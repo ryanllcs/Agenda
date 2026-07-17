@@ -6,7 +6,7 @@ def visualizar_contatos():
         print("Nenhum contato cadastrado.")
         return
     for contato in contatos:
-        print(f"📞 {contato['nome']}: {contato['telefone']}")
+        print(f" {contato['nome']}: {contato['telefone']}")
 
 def adicionar_contato(nome, numero):
     contato = {"nome": nome, "telefone": numero}
@@ -39,7 +39,7 @@ def favoritar_contato():
                 print("Esse contato já está nos favoritos!")
             else:
                 contatos_favoritos.append(contato)
-                print("Contato adicionado à lista de favoritos! 🌟")
+                print("Contato adicionado à lista de favoritos! ")
             return
     print("Contato não encontrado.")
 
@@ -48,7 +48,7 @@ def deletar_favorito():
         print("Sua lista de favoritos está vazia!")
         return
     for contato in contatos_favoritos:
-        print(f"⭐ {contato['nome']}: {contato['telefone']}")
+        print(f" {contato['nome']}: {contato['telefone']}")
     nome = input("Digite o nome do contato que deseja remover dos favoritos: ")
     for contato in contatos_favoritos:
         if contato["nome"] == nome:
